@@ -133,15 +133,15 @@ const ProductCard = ({ product, index }) => {
       </div>
 
       <div className="p-6">
-        <h3 className="text-xl font-bold text-gray-800 mb-2">{product.name}</h3>
-        <p className="text-gray-600 mb-4 line-clamp-2">{product.description}</p>
+        <h3 className="text-xl font-bold text-gray-800 mb-4">{product.name}</h3>
+        {/* <p className="text-gray-600 mb-4 line-clamp-2">{product.description}</p> */}
 
         <div className="flex items-center justify-between">
           <div>
-            <span className="text-2xl font-bold text-primary-600">₹{product.price}</span>
+            <span className="text-xl font-bold text-primary-600">₹{product.price}</span>
             {product.originalPrice && (
-              <span className="text-gray-400 line-through ml-2">
-                ₹{product.originalPrice}
+              <span className="ml-2">
+                {/* ₹{product.originalPrice} */}
               </span>
             )}
           </div>

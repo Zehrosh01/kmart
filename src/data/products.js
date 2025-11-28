@@ -68,6 +68,7 @@ export const products = [
     name: 'Kids Umbrella with Cartoon Design',
     description: 'Colorful kids umbrella with fun cartoon characters, safe rounded tips',
     price: 199,
+    originalPrice: 333,
     image: 'https://images.unsplash.com/photo-1558486012-817176f84c6d?w=500',
     category: 'Umbrellas',
     badge: 'Kids Special',
