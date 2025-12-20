@@ -200,29 +200,29 @@ const Products = () => {
           </p> */}
         </motion.div>
 
-        {/* Category Filter */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="flex flex-wrap justify-center gap-4 mb-12"
-        >
-          {categories.map((category) => (
-            <motion.button
-              key={category}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() => handleCategoryChange(category)}
-              className={`px-6 py-3 rounded-lg font-semibold transition-all ${
-                selectedCategory === category
-                  ? 'bg-primary-600 text-white shadow-lg'
-                  : 'bg-white text-gray-700 hover:bg-gray-100 shadow'
-              }`}
-            >
-              {category}
-            </motion.button>
-          ))}
-        </motion.div>
+        {/* Category Filter
+        // <motion.div
+        //   initial={{ opacity: 0, y: 20 }}
+        //   animate={{ opacity: 1, y: 0 }}
+        //   transition={{ delay: 0.2 }}
+        //   className="flex flex-wrap justify-center gap-4 mb-12"
+        // >
+        //   {categories.map((category) => (
+        //     <motion.button
+        //       key={category}
+        //       whileHover={{ scale: 1.05 }}
+        //       whileTap={{ scale: 0.95 }}
+        //       onClick={() => handleCategoryChange(category)}
+        //       className={`px-6 py-3 rounded-lg font-semibold transition-all ${
+        //         selectedCategory === category
+        //           ? 'bg-primary-600 text-white shadow-lg'
+        //           : 'bg-white text-gray-700 hover:bg-gray-100 shadow'
+        //       }`}
+        //     >
+        //       {category}
+        //     </motion.button>
+        //   ))}
+        // </motion.div> */}
 
         {/* Products Grid - 2 columns on mobile */}
         <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
