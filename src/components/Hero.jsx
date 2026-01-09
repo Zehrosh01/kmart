@@ -33,7 +33,7 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6"
           >
-            Welcome to <span className="text-secondary-400">Khatija Mart</span>
+            Welcome to <span className="text-secondary-400">Khadija Mart</span>
           </motion.h1>
 
           <motion.p
@@ -69,7 +69,7 @@ const Hero = () => {
             transition={{ duration: 1, delay: 0.8 }}
             className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8"
           >
-            {[
+            {/* {[
               { number: '500+', label: 'Products' },
               { number: '1000+', label: 'Happy Customers' },
               { number: '5+', label: 'Years Experience' },
@@ -84,7 +84,7 @@ const Hero = () => {
                 <h3 className="text-4xl font-bold text-secondary-400 mb-2">{stat.number}</h3>
                 <p className="text-primary-100">{stat.label}</p>
               </motion.div>
-            ))}
+            ))} */}
           </motion.div>
         </div>
       </div>

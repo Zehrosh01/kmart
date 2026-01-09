@@ -172,7 +172,7 @@
 import { motion } from 'framer-motion'
 import { FaShoppingCart, FaEye } from 'react-icons/fa'
 
-const WHATSAPP_NUMBER = '919876543210' // <-- replace with client number (no +, spaces)
+const WHATSAPP_NUMBER = '918999326122' // <-- replace with client number (no +, spaces)
 
 const ProductCard = ({ product, index }) => {
   if (!product) return null

@@ -1,5 +1,7 @@
+
+// src/components/Footer.jsx
 import { Link } from 'react-router-dom'
-import { FaFacebook, FaInstagram, FaTwitter, FaWhatsapp } from 'react-icons/fa'
+import { FaFacebook, FaInstagram, FaTwitter, FaWhatsapp, FaMapMarkerAlt, FaEnvelope, FaPhone } from 'react-icons/fa'
 import { motion } from 'framer-motion'
 
 const Footer = () => {
@@ -7,7 +9,7 @@ const Footer = () => {
     { icon: FaFacebook, href: '#', label: 'Facebook' },
     { icon: FaInstagram, href: '#', label: 'Instagram' },
     { icon: FaTwitter, href: '#', label: 'Twitter' },
-    { icon: FaWhatsapp, href: '#', label: 'WhatsApp' },
+    { icon: FaWhatsapp, href: 'https://wa.me/918999326122', label: 'WhatsApp' },
   ]
 
   return (
@@ -16,7 +18,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold text-white mb-4">Khatija Mart</h3>
+            <h3 className="text-2xl font-bold text-white mb-4">Khadija Mart</h3>
             <p className="text-gray-400 mb-4">
               Your trusted wholesale & retail supplier for quality products at the best prices.
             </p>
@@ -25,11 +27,13 @@ const Footer = () => {
                 <motion.a
                   key={social.label}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   whileHover={{ scale: 1.2, y: -2 }}
-                  className="text-gray-400 hover:text-primary-400 transition-colors"
+                  className="text-gray-400 hover:text-primary-400 transition-colors p-2 rounded-lg hover:bg-gray-800"
                   aria-label={social.label}
                 >
-                  <social.icon size={24} />
+                  <social.icon size={20} />
                 </motion.a>
               ))}
             </div>
@@ -42,8 +46,8 @@ const Footer = () => {
               {['Home', 'Products', 'Menu', 'Contact'].map((item) => (
                 <li key={item}>
                   <Link
-                    to={`/${item.toLowerCase()}`}
-                    className="hover:text-primary-400 transition-colors"
+                    to={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
+                    className="hover:text-primary-400 transition-colors flex items-center gap-2 py-1"
                   >
                     {item}
                   </Link>
@@ -52,20 +56,48 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
+          {/* Contact Info - PROPERLY ARRANGED */}
           <div>
-            <h4 className="text-lg font-semibold text-white mb-4">Contact Us</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li>📍 Nagpur, Maharashtra, India</li>
-              <li>📧 info@khatijamart.com</li>
-              <li>📱 +91 98765 43210</li>
-              <li>🕒 Mon - Sat: 9:00 AM - 7:00 PM</li>
-            </ul>
+            <h4 className="text-lg font-semibold text-white mb-6">Contact Us</h4>
+            <div className="space-y-4">
+              {/* Address */}
+              <div className="flex items-start gap-3 p-3 bg-gray-800/50 rounded-lg">
+                <FaMapMarkerAlt className="text-primary-400 mt-1 flex-shrink-0" size={18} />
+                <div className="text-sm text-gray-300 leading-relaxed">
+                  <p>Plot No. 03, Laxminarayan Marg</p>
+                  <p>Near Naka No. 02, Kamptee Road</p>
+                  <p>Raza Town, Mhasala, Nagpur</p>
+                  <p className="text-xs text-gray-400 mt-1">Maharashtra - 440026</p>
+                </div>
+              </div>
+
+              {/* Email */}
+              <div className="flex items-center gap-3 p-3 bg-gray-800/50 rounded-lg hover:bg-gray-800 transition-colors">
+                <FaEnvelope className="text-primary-400 flex-shrink-0" size={18} />
+                <a
+                  href="mailto:info@khatijamart.com"
+                  className="text-gray-300 hover:text-primary-400 font-medium transition-colors"
+                >
+                  info@khatijamart.com
+                </a>
+              </div>
+
+              {/* Phone */}
+              <div className="flex items-center gap-3 p-3 bg-gray-800/50 rounded-lg hover:bg-gray-800 transition-colors">
+                <FaPhone className="text-primary-400 flex-shrink-0" size={18} />
+                <a
+                  href="tel:+918999326122"
+                  className="text-gray-300 hover:text-primary-400 font-semibold transition-colors"
+                >
+                  +91 89993 26122
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
-          <p>&copy; {new Date().getFullYear()} Khatija Mart. All rights reserved.</p>
+        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+          <p>&copy; {new Date().getFullYear()} Khadija Mart. All rights reserved.</p>
         </div>
       </div>
     </footer>
